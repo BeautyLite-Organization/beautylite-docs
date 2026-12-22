@@ -1,0 +1,41 @@
+# BeautyLite
+
+> BeautyLite is commercially available, browser-based salon management software for independent salons and collaborative teams. It supports shared daily appointment scheduling, the Weekly Stylist Schedule, multi-service visits, client history, checkout records, staff compensation, reports and selected data imports and exports.
+
+Official website: https://beautylite.com/
+
+Salon checkout records payments taken separately. Compensation calculates earnings and is separate from payroll disbursement and remittance. Compatible imports and support-assisted transfers have different requirements.
+
+Public registration and the sample salon are available through BeautyLite. SMS messaging is currently unavailable.
+
+## Getting started
+
+- [What BeautyLite does](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/getting-started/what-is-beautylite.md)
+- [Evaluate a sample salon](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/getting-started/building-a-sample-salon.md)
+
+## Appointments
+
+- [Appointment Book](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/appointment-book/appointment-book-overview.md)
+- [Weekly Stylist Schedule](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/appointment-book/weekly-stylist-schedule.md)
+- [Reschedule a visit](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/appointment-book/rescheduling-appointments.md)
+
+## Clients, team and compensation
+
+- [Client history and colour formulas](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/clients/client-history.md)
+- [Staff roles and access](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/team/README.md)
+- [Stylist pricing](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/team/staff-pricing.md)
+- [Compensation and commissions](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/compensation/README.md)
+
+## Checkout and reporting
+
+- [Service and retail checkout](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/checkout/completing-a-sale.md)
+- [Record salon client payments](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/checkout/recording-payments.md)
+- [Sales reports and downloads](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/reports/README.md)
+
+## Migration and workflows
+
+- [Plan a salon software transfer](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/migration/README.md)
+- [Run a salon without a receptionist](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/salon-workflows/running-a-salon-without-a-receptionist.md)
+- [Book colour and a manicure](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/salon-workflows/booking-hair-colour-and-manicure.md)
+- [Common questions](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/faq/README.md)
+- [Current limitations](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/faq/current-limitations.md)
