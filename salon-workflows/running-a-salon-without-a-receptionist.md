@@ -10,9 +10,10 @@ Calls, arrivals and schedule changes can come in while every stylist has a clien
 
 1. Open **Appointment Book** and use **Today** or the calendar to choose the day.
 2. Scan the requested stylist’s column for appointments, blocked time and working hours. If the client is flexible about the day, select the stylist’s name to open their [weekly schedule](../appointment-book/weekly-stylist-schedule.md).
-3. If you take the booking, open the chosen time, find the client by phone, name or email, and assign the eligible stylist and service. Choose **Schedule**.
-4. If the client is already booked, open the existing ticket. Use **Confirmed** or **Checked In** as appropriate. For an agreed time change, use **Move** on an eligible visit.
-5. At handoff, have the next stylist open the same visit to check their service, timing and notes. Complete the sale from that ticket.
+3. If no opening works, [add a Waiting List request](../appointment-book/waiting-list.md). Agree who will contact the client and record the follow-up in **Internal notes**. A suggested opening stays available to others until someone saves the booking.
+4. If you take the booking, open the chosen time, find the client by phone, name or email, and assign the eligible stylist and service. Choose **Schedule**.
+5. If the client is already booked, open the existing ticket. Use **Confirmed** or **Checked In** as appropriate. For an agreed time change, use **Move** on an eligible visit.
+6. At handoff, have the next stylist open the same visit to check their service, timing and notes. Complete the sale from that ticket.
 
 ## Fictional example
 

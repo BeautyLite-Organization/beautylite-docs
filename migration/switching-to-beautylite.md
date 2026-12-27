@@ -8,7 +8,7 @@ Transferring the live book takes preparation. Agree what should move, when the c
 
 ## Steps
 
-1. List clients, retail products, staff, services and future bookings separately. Identify which historical records, formulas or balances you still need to consult.
+1. List clients, retail products, staff, services and future bookings separately. Identify which historical records, formulas or balances you still need to consult. List [outstanding gift certificates](preparing-data.md#existing-gift-certificates) separately from client account balances.
 2. Ask about the available exports from your current product. Describe the source, file formats and desired record types to BeautyLite support before sharing any files. Agree the supported scope and any service fees.
 3. Set up the establishment settings, staff, services and eligibility. Align time zone, working hours and service durations before reviewing future bookings.
 4. Preview and import compatible client and product files using [Manage data](preparing-data.md). Ask support to assess transferring future appointments. The customer import screen does not accept a general appointment CSV or workbook.

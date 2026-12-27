@@ -19,7 +19,7 @@ Owners, Managers and Employees with scheduling access can open the view. The sty
 
 By default, the week shows days when both the salon and the stylist normally work. A stylist with no effective hours schedule follows the salon’s configured working days. Temporary unavailability on a normally visible day stays visible. An explicit availability block or an appointment shown in the book, including a closed visit, can bring an otherwise hidden day into view.
 
-Owners and Managers can set **Working days** in **Settings → Appointment Book**. Select at least one day and choose **Save changes**. This setting controls which dates initially appear in the week. It does not change a stylist’s working hours or enforce a booking rule.
+Owners and Managers can set **Working days** in **Settings → Appointment Book**. Select at least one day and choose **Save changes**. Working days control which dates initially appear in the week and limit [Waiting List suggestions](waiting-list.md). Showing a hidden day does not change a stylist’s working hours. Manual bookings still use the usual availability checks.
 
 Turn on **Show all days** to see all seven dates. The choice follows week and stylist changes during the current Appointment Book session. The date range and calendar still show the full week when some days are hidden. If the grid says **No working days scheduled for this week**, check **Show all days**, the staff member’s hours or the next week.
 

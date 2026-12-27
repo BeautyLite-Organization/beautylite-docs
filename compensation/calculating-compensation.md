@@ -24,7 +24,7 @@ The owner has a saved calculation for the period and a record of payment status.
 
 ## Limits
 
-Processing an open period does not prevent later sales or corrections. Marking an amount paid does not send money or handle payroll deductions and remittances.
+Later sales or corrections can leave a saved unpaid calculation out of date. Review the changes before recalculating. Paid results keep their original amounts. Record eligible differences as adjustments. Redeeming a gift certificate changes how a visit is settled and leaves the service commission basis intact. Marking an amount paid does not send money or handle payroll deductions and remittances.
 
 ## Related documentation
 

@@ -1,6 +1,6 @@
 # Check out services and retail products on one ticket
 
-A client may buy retail items at the end of a multi-stylist visit. Record all charges and payment methods together.
+A client may buy retail items at the end of a multi-stylist visit. Record service and retail charges together. Sell new [gift certificates](gift-certificates.md) separately.
 
 **Who it’s for** · Staff handling salon checkout, including scheduled and walk-in sales.
 
@@ -11,7 +11,7 @@ A client may buy retail items at the end of a multi-stylist visit. Record all ch
 1. Open the booked visit in **Appointment Book**, or start a new ticket for a walk-in.
 2. Review the service lines and prices. Choose **Add product**, search for the item and select it. Add another line for each additional unit. Set staff attribution where applicable and enter any agreed tip.
 3. Review discounts, tax and **Total**. If stock control blocks the sale, verify the item and recorded availability.
-4. Under **Tenders**, choose the payment method and enter the amount received. Use **Add tender** for an additional method and confirm **Amount Due** is zero after settlement.
+4. Under **Tenders**, choose the payment method and enter the amount received. For a redemption, choose **Gift certificate** and check the balance before applying it. Use **Add tender** for an additional method and confirm **Amount Due** is zero after settlement.
 5. Select an eligible receipt option if requested and choose **Checkout**. Confirm the ticket is closed.
 
 ## Fictional example

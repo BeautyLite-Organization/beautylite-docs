@@ -15,4 +15,8 @@ For products, download the **CSV template** if preparing a new compatible file. 
 
 For settings, review current and proposed values, then select the changes to apply. Upload preview and import confirmation are separate steps. Check the outcome after confirming.
 
+## Existing gift certificates
+
+An Owner or Manager can [register existing certificates](../checkout/gift-certificates.md) individually using their codes and remaining balances. Reconcile the outstanding total before accepting redemptions. Do not sell the certificates again to bring them across.
+
 A generic file or workbook from another salon system may need preparation. Ask support before changing your live schedule. See [importing client records](preparing-client-data.md), the [migration checklist](switching-to-beautylite.md) and [data export](data-export.md).

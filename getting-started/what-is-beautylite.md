@@ -8,6 +8,8 @@ BeautyLite is designed for independent hair salons, owner-operated establishment
 
 Start the day in the shared **Appointment Book**. See who is working, check the services on each visit and open a [stylist’s week](../appointment-book/weekly-stylist-schedule.md) to find a suitable time. Keep different service providers and start times on the same visit. Open the ticket when the client arrives to check in, review previous services or look up a saved colour formula.
 
+If no time works, use [Waiting List](../appointment-book/waiting-list.md) to record a request and review openings. Sell physical or electronic [gift certificates](../checkout/gift-certificates.md) separately and redeem them on eligible visits.
+
 At the end of the visit, use that ticket to enter retail products and tips, record the salon’s payments and close the sale. At the end of the day, review recorded sales and money received. Use **Compensation** when it is time to review hours and commissions for the pay period.
 
 ## Fit and access

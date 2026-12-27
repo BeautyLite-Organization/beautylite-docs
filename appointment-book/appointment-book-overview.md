@@ -13,3 +13,11 @@ See [booking and moving a visit](../salon-workflows/booking-hair-colour-and-mani
 - [Weekly Stylist Schedule](weekly-stylist-schedule.md)
 - [Appointment statuses](managing-appointment-statuses.md)
 - [Calendar and display settings](appointment-book-settings.md)
+
+## When the time you need is taken
+
+Use [Waiting List](waiting-list.md) to record the services and times the client would accept. Contact the client before booking a suggestion.
+
+## When an update appears
+
+If you see an orange or amber update notice, finish or discard your draft and wait for any checkout or save to finish. Choose **Refresh now** when ready. The notice stays visible until you refresh. If asked to check your last submission, look up the result before trying again.

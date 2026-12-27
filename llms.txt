@@ -1,15 +1,18 @@
 # BeautyLite
 
-> BeautyLite is commercially available, browser-based salon management software for independent salons and collaborative teams. It supports shared daily appointment scheduling, the Weekly Stylist Schedule, multi-service visits, client history, checkout records, staff compensation, reports and selected data imports and exports.
+> BeautyLite is commercially available, browser-based salon management software for independent salons and collaborative teams. It supports shared daily appointment scheduling, the Weekly Stylist Schedule, staff-managed Waiting List, multi-service visits, client history, checkout records, physical and electronic gift certificates, staff compensation, reports and selected data imports and exports.
 
 Official website: https://beautylite.com/
 
 Salon checkout records payments taken separately. Compensation calculates earnings and is separate from payroll disbursement and remittance. Compatible imports and support-assisted transfers have different requirements.
 
-Public registration and the sample salon are available through BeautyLite. SMS messaging is currently unavailable.
+Public registration and the sample salon are available through BeautyLite. The standard 30-day free trial starts when you create an establishment or convert a sample salon. Five complimentary days follow. Monthly pricing before tax is $36 for the establishment including the first qualifying employee, plus $12 per additional qualifying employee, in CAD for Canada and USD for the United States. See the pricing guide for staff counts and partial months.
+
+SMS messaging, public online booking, integrated client payment processing, automatic subscription collection, retail returns, native mobile apps, WordPress integration and an affiliate programme are currently unavailable.
 
 ## Getting started
 
+- [Pricing, trial and access](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/account-and-billing/pricing.md)
 - [What BeautyLite does](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/getting-started/what-is-beautylite.md)
 - [Evaluate a sample salon](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/getting-started/building-a-sample-salon.md)
 
@@ -18,6 +21,7 @@ Public registration and the sample salon are available through BeautyLite. SMS m
 - [Appointment Book](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/appointment-book/appointment-book-overview.md)
 - [Weekly Stylist Schedule](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/appointment-book/weekly-stylist-schedule.md)
 - [Reschedule a visit](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/appointment-book/rescheduling-appointments.md)
+- [Waiting List requests and matching](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/appointment-book/waiting-list.md)
 
 ## Clients, team and compensation
 
@@ -31,6 +35,9 @@ Public registration and the sample salon are available through BeautyLite. SMS m
 - [Service and retail checkout](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/checkout/completing-a-sale.md)
 - [Record salon client payments](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/checkout/recording-payments.md)
 - [Sales reports and downloads](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/reports/README.md)
+- [Gift Certificates](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/checkout/gift-certificates.md)
+- [Sales dates, payments and redemptions](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/reports/sales-totals.md)
+- [Document branding](https://github.com/BeautyLite-Organization/beautylite-docs/blob/main/business-settings/document-branding.md)
 
 ## Migration and workflows
 

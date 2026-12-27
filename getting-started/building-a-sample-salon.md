@@ -11,7 +11,7 @@ A sample salon helps you see whether the scheduling and checkout workflows fit t
 1. Open [Build your sample salon](https://app.beautylite.com/demo). Choose your establishment type, location and team size.
 2. Confirm your email and open **Activate your sample salon**.
 3. In **Appointment Book**, open a fictional appointment, review its services and use a new fictional client to practise booking. Try viewing history and moving a visit.
-4. Review sample sales and compensation under **Reports**.
+4. Review sample sales and compensation under **Reports**. Tax rates in the sample salon are illustrative. Review your [tax settings](../business-settings/README.md) before using the salon for real sales.
 5. When you’re ready to use BeautyLite for your salon, review the [current terms](../account-and-billing/pricing.md) and the conversion screen’s **Choose what happens to your data** options. Decide whether to keep all records, clear operational records or clear them and request import help.
 
 ## Fictional example
@@ -24,7 +24,11 @@ The owner can compare the tools with daily salon needs using sample records. If 
 
 ## Limits
 
-Sample records expire with the temporary salon. Client messaging and staff invitations are restricted. Review the current terms before converting your sample salon.
+The sample salon is separate from your 30-day trial. The trial starts on conversion. Client messages and staff invitations are disabled in the temporary salon. Use fictional records.
+
+Access ends after 72 hours without activity or seven days after activation, whichever comes first. Leaving a tab open does not extend access. If inactivity ends the demo early, the salon can be removed immediately. If you reach day seven while still active, you have three more days to convert, without ordinary demo access.
+
+Keeping data includes both sample records and your additions. Clearing removes operational records. Requesting help starts a migration discussion. It does not transfer files automatically. After conversion, review notification settings. Appointments kept from the demo do not receive scheduled reminders.
 
 ## Related documentation
 
