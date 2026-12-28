@@ -12,6 +12,10 @@ Yes. Owners, Managers and Employees can use the shared Appointment Book, with st
 
 Yes. Assign the service and an optional price to each eligible stylist. A new booking first considers the client’s latest qualifying closed-ticket price for that service and stylist. [Set stylist pricing](../team/staff-pricing.md)
 
+## Can I request the same services as last time?
+
+Yes. Select the client in a [Waiting List request](../appointment-book/waiting-list.md), open **HISTORY** and choose **Copy appointment** under **Past**. Check the professionals and durations. Prices are set when booking. If the previous visit included a gap or overlap, choose **Book manually** and adjust the times in Ticket.
+
 ## Can I add a client to a waiting list?
 
 Yes. Use [Waiting List](../appointment-book/waiting-list.md) to record the services and preferred times. BeautyLite checks every ten minutes. Staff contact the client and save the appointment. Check salon hours, stylist participation and effective schedules if an opening is missing.

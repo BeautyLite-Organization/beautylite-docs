@@ -12,6 +12,8 @@ The same visit keeps its client, services, assigned staff, durations, gaps, over
 
 A move can’t take the visit across midnight. If someone else has updated the source visit, reopen the current appointment and review it before trying again. To change just one service, edit that service in the ticket. Use **Copy** to make a separate new booking from an eligible visit.
 
+If the client is waiting for an opening, start a [Waiting List request](waiting-list.md) and choose **HISTORY** → **Past** → **Copy appointment**. This prepares editable services without reserving a time. Use **Book manually** for gaps or overlaps.
+
 - [Appointment Book overview](appointment-book-overview.md)
 - [Weekly Stylist Schedule](weekly-stylist-schedule.md)
 - [Root colour and manicure workflow](../salon-workflows/booking-hair-colour-and-manicure.md)

@@ -1,5 +1,9 @@
 # Documentation changelog
 
+## Unreleased
+
+- Adjust each [Waiting List](appointment-book/waiting-list.md) service duration or copy services from [client history](clients/client-history.md). Review gaps and overlaps in the Ticket editor when booking manually.
+
 ## 1.1.0 · 2026-12-27
 
 - Use the new [Waiting List guide](appointment-book/waiting-list.md) to record requests, check how Flexible and Scheduled hours affect suggestions and book an opening after contacting the client.

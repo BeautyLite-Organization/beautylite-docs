@@ -16,7 +16,7 @@ See [booking and moving a visit](../salon-workflows/booking-hair-colour-and-mani
 
 ## When the time you need is taken
 
-Use [Waiting List](waiting-list.md) to record the services and times the client would accept. Contact the client before booking a suggestion.
+Use [Waiting List](waiting-list.md) to record the services and times the client would accept. For a returning client, choose **HISTORY** in the request, then **Copy appointment** under **Past**. Review each duration and professional. Contact the client before booking a suggestion. For visits with processing gaps or overlaps, choose **Book manually** and adjust the service starts in Ticket.
 
 ## When an update appears
 
